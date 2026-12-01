@@ -1,6 +1,6 @@
 {
   "pipeline_version": "1.0.0",
-  "built_at_utc": "2026-11-30T22:28:04+00:00",
+  "built_at_utc": "2026-12-01T05:48:38+00:00",
   "coverage": {
     "from": "2019-10-01",
     "to": "2026-11-27"
@@ -9,7 +9,7 @@
     "estr_rate": {
       "ecb_key": "EST/B.EU000A2X2A25.WT",
       "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:27:25+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:16+00:00",
       "raw_file": "pipeline/raw/estr_rate.csv",
       "raw_sha256": "dcadaae1beb215f93658846e6036b940d4a3a7e2dc1dfef2ab3b029e0269c16d",
       "raw_rows": 1835
@@ -17,7 +17,7 @@
     "estr_volume": {
       "ecb_key": "EST/B.EU000A2X2A25.TT",
       "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.TT?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:27:27+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:16+00:00",
       "raw_file": "pipeline/raw/estr_volume.csv",
       "raw_sha256": "4eabdb3e19a6920eb41a15a55f62ef90c21a25ad2b96ef2f54e35a08c82c8249",
       "raw_rows": 1835
@@ -25,7 +25,7 @@
     "estr_transactions": {
       "ecb_key": "EST/B.EU000A2X2A25.NT",
       "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.NT?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:27:29+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:17+00:00",
       "raw_file": "pipeline/raw/estr_transactions.csv",
       "raw_sha256": "7ece9bf32f358ae47303dff3051fab7fce7e60597fa4108a36f307380a63ac4f",
       "raw_rows": 1835
@@ -33,15 +33,15 @@
     "dfr": {
       "ecb_key": "FM/D.U2.EUR.4F.KR.DFR.LEV",
       "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:27:33+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:20+00:00",
       "raw_file": "pipeline/raw/dfr.csv",
-      "raw_sha256": "f359711890012dca53c7ec6bc63225d9ac1f8e97f0dd91d161847143ff11f299",
-      "raw_rows": 2618
+      "raw_sha256": "a994372295cb2cbe4a8f87edc001d13db8ecadbe00e1084217ea2ded1e5974d8",
+      "raw_rows": 2619
     },
     "yc_aaa_2y": {
       "ecb_key": "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:27:36+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:21+00:00",
       "raw_file": "pipeline/raw/yc_aaa_2y.csv",
       "raw_sha256": "345a0c2c38f018d6270576e28e03a0892ab82a6960e85558efb8b65d2692700f",
       "raw_rows": 1829
@@ -49,7 +49,7 @@
     "yc_aaa_5y": {
       "ecb_key": "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:27:41+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:22+00:00",
       "raw_file": "pipeline/raw/yc_aaa_5y.csv",
       "raw_sha256": "b44f442cdb5fedbc77fa5b8eef1af1cb84b8cd72c1a5c10627326d30c1853c8b",
       "raw_rows": 1829
@@ -57,7 +57,7 @@
     "yc_aaa_10y": {
       "ecb_key": "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
       "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:27:44+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:23+00:00",
       "raw_file": "pipeline/raw/yc_aaa_10y.csv",
       "raw_sha256": "0a3f7ab10e50453b760fb0e81f358fcb172f721d7c39426e32285b69cdf962c9",
       "raw_rows": 1829
@@ -65,7 +65,7 @@
     "euribor_1m": {
       "ecb_key": "FM/M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA",
       "url": "https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:27:49+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:24+00:00",
       "raw_file": "pipeline/raw/euribor_1m.csv",
       "raw_sha256": "10172f392b07e5d4f571a0ebda48c660e049ba2f35fafef6d1e954b9b095c86d",
       "raw_rows": 85
@@ -73,7 +73,7 @@
     "euribor_3m": {
       "ecb_key": "FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA",
       "url": "https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:27:54+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:27+00:00",
       "raw_file": "pipeline/raw/euribor_3m.csv",
       "raw_sha256": "18e1646c8c8d69a86c98c91cf4c5dc219e19491d3b6e0b0964eabd18126e881f",
       "raw_rows": 85
@@ -81,7 +81,7 @@
     "euribor_6m": {
       "ecb_key": "FM/M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA",
       "url": "https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:27:56+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:29+00:00",
       "raw_file": "pipeline/raw/euribor_6m.csv",
       "raw_sha256": "48e5f0163b357510e6fa317d998d02476f5b9e4f002d0e1e5d51b1f681262fae",
       "raw_rows": 85
@@ -89,7 +89,7 @@
     "euribor_12m": {
       "ecb_key": "FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA",
       "url": "https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA?format=csvdata&detail=dataonly&startPeriod=2019-10-01",
-      "fetched_at_utc": "2026-11-30T22:28:00+00:00",
+      "fetched_at_utc": "2026-12-01T05:48:30+00:00",
       "raw_file": "pipeline/raw/euribor_12m.csv",
       "raw_sha256": "a8357767f52a0d6fafa54c2e47eed5f3b86e2e8ffecc2e0705efaff87468ace2",
       "raw_rows": 85
@@ -108,8 +108,8 @@
     },
     {
       "file": "data/rates_long.csv",
-      "rows": 13950,
-      "sha256": "def12ce7ce3b2f8ba37c8ebd11389d3cc2eb2ec4a69295a519fc6e6d5a34749b"
+      "rows": 13951,
+      "sha256": "0ebf607b20d6c8d16760496b75b10bb870b91e412076750a01296fa9771fd03a"
     },
     {
       "file": "data/dq_log.csv",
