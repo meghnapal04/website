@@ -2618,6 +2618,7 @@ date,field,value,unit,freq,source_key
 2026-11-29,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
 2026-11-30,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
 2026-12-01,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
+2026-12-02,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
 2019-10-01,estr_rate,-0.549,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2019-10-02,estr_rate,-0.551,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2019-10-03,estr_rate,-0.555,% p.a.,daily,EST/B.EU000A2X2A25.WT
@@ -4453,6 +4454,7 @@ date,field,value,unit,freq,source_key
 2026-11-25,estr_rate,2.444,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2026-11-26,estr_rate,2.445,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2026-11-27,estr_rate,2.443,% p.a.,daily,EST/B.EU000A2X2A25.WT
+2026-11-30,estr_rate,2.445,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2019-10-01,estr_transactions,432,count,daily,EST/B.EU000A2X2A25.NT
 2019-10-02,estr_transactions,397,count,daily,EST/B.EU000A2X2A25.NT
 2019-10-03,estr_transactions,373,count,daily,EST/B.EU000A2X2A25.NT
@@ -6288,6 +6290,7 @@ date,field,value,unit,freq,source_key
 2026-11-25,estr_transactions,913,count,daily,EST/B.EU000A2X2A25.NT
 2026-11-26,estr_transactions,906,count,daily,EST/B.EU000A2X2A25.NT
 2026-11-27,estr_transactions,872,count,daily,EST/B.EU000A2X2A25.NT
+2026-11-30,estr_transactions,817,count,daily,EST/B.EU000A2X2A25.NT
 2019-10-01,estr_volume,35996,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2019-10-02,estr_volume,33549,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2019-10-03,estr_volume,29200,EUR millions,daily,EST/B.EU000A2X2A25.TT
@@ -8123,6 +8126,7 @@ date,field,value,unit,freq,source_key
 2026-11-25,estr_volume,61295,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2026-11-26,estr_volume,62376,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2026-11-27,estr_volume,55597,EUR millions,daily,EST/B.EU000A2X2A25.TT
+2026-11-30,estr_volume,54883,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2019-10-01,euribor_12m,-0.3042174,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 2019-11-01,euribor_12m,-0.2719524,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 2019-12-01,euribor_12m,-0.2614,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
@@ -8208,6 +8212,7 @@ date,field,value,unit,freq,source_key
 2026-08-01,euribor_12m,2.9536667,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 2026-09-01,euribor_12m,3.247,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 2026-10-01,euribor_12m,3.2385909,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
+2026-11-01,euribor_12m,3.3139048,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 2019-10-01,euribor_1m,-0.4554783,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA
 2019-11-01,euribor_1m,-0.45,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA
 2019-12-01,euribor_1m,-0.4529,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA
@@ -8293,6 +8298,7 @@ date,field,value,unit,freq,source_key
 2026-08-01,euribor_1m,2.2209524,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA
 2026-09-01,euribor_1m,2.4143636,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA
 2026-10-01,euribor_1m,2.4358182,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA
+2026-11-01,euribor_1m,2.4712381,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1MD_.HSTA
 2019-10-01,euribor_3m,-0.4128696,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
 2019-11-01,euribor_3m,-0.4012857,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
 2019-12-01,euribor_3m,-0.3947,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
@@ -8378,6 +8384,7 @@ date,field,value,unit,freq,source_key
 2026-08-01,euribor_3m,2.5131429,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
 2026-09-01,euribor_3m,2.6350455,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
 2026-10-01,euribor_3m,2.6346818,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
+2026-11-01,euribor_3m,2.7874762,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA
 2019-10-01,euribor_6m,-0.3615652,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
 2019-11-01,euribor_6m,-0.337381,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
 2019-12-01,euribor_6m,-0.33555,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
@@ -8463,6 +8470,7 @@ date,field,value,unit,freq,source_key
 2026-08-01,euribor_6m,2.7133333,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
 2026-09-01,euribor_6m,2.9215909,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
 2026-10-01,euribor_6m,2.9746818,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
+2026-11-01,euribor_6m,3.032619,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR6MD_.HSTA
 2019-10-01,yc_aaa_10y,-0.4911456206,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2019-10-02,yc_aaa_10y,-0.4890583508,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2019-10-03,yc_aaa_10y,-0.5450250683,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
@@ -10292,6 +10300,7 @@ date,field,value,unit,freq,source_key
 2026-11-25,yc_aaa_10y,3.259180749,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2026-11-26,yc_aaa_10y,3.305334311,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2026-11-27,yc_aaa_10y,3.305088666,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
+2026-11-30,yc_aaa_10y,3.309014235,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2019-10-01,yc_aaa_2y,-0.7908502089,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2019-10-02,yc_aaa_2y,-0.7977470724,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2019-10-03,yc_aaa_2y,-0.808946633,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
@@ -12121,6 +12130,7 @@ date,field,value,unit,freq,source_key
 2026-11-25,yc_aaa_2y,2.968699303,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2026-11-26,yc_aaa_2y,3.030747896,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2026-11-27,yc_aaa_2y,3.015663057,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
+2026-11-30,yc_aaa_2y,3.024530312,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2019-10-01,yc_aaa_5y,-0.747786125,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2019-10-02,yc_aaa_5y,-0.7487159316,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2019-10-03,yc_aaa_5y,-0.7823411466,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
@@ -13950,3 +13960,4 @@ date,field,value,unit,freq,source_key
 2026-11-25,yc_aaa_5y,2.992579967,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2026-11-26,yc_aaa_5y,3.052844542,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2026-11-27,yc_aaa_5y,3.044764062,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
+2026-11-30,yc_aaa_5y,3.048996994,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
