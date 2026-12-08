@@ -15,7 +15,10 @@ import argparse
 import hashlib
 import io
 import json
+import socket
 import sys
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -38,6 +41,33 @@ def sha256(b: bytes) -> str:
     return hashlib.sha256(b).hexdigest()
 
 
+class SourceUnavailable(Exception):
+    """The ECB feed stayed unreachable after every retry (not a data problem)."""
+
+
+RETRY_WAITS = (15, 30, 60, 120)  # seconds between attempts; ~4 min in total
+
+
+def fetch(url: str) -> bytes:
+    """GET url, retrying temporary failures (HTTP 429/5xx, timeouts, network errors)."""
+    req = urllib.request.Request(url, headers={"Accept": "text/csv"})
+    for attempt in range(len(RETRY_WAITS) + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 and e.code < 500:
+                raise
+            err = f"HTTP {e.code} {e.reason}"
+        except (urllib.error.URLError, socket.timeout, TimeoutError, ConnectionError) as e:
+            err = str(e)
+        if attempt == len(RETRY_WAITS):
+            raise SourceUnavailable(f"{url}: {err} (after {attempt + 1} attempts)")
+        wait = RETRY_WAITS[attempt]
+        print(f"  {err} - retrying in {wait}s ({attempt + 1}/{len(RETRY_WAITS)})", flush=True)
+        time.sleep(wait)
+
+
 # 1. INGEST ------------------------------------------------------------------
 def ingest(offline: bool):
     RAW.mkdir(exist_ok=True)
@@ -48,9 +78,7 @@ def ingest(offline: bool):
         # snapshot. If the ECB feed is down or truncated, the build stops and the
         # last good data stays published.
         for field, src in SERIES.items():
-            req = urllib.request.Request(url_for(src["key"]), headers={"Accept": "text/csv"})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                body = r.read()
+            body = fetch(url_for(src["key"]))
             header = body.split(b"\n", 1)[0]
             if b"TIME_PERIOD" not in header or b"OBS_VALUE" not in header:
                 raise SystemExit(f"ABORT: unexpected response for {field} ({src['key']})")
@@ -283,4 +311,10 @@ def page_payload(daily, monthly, flags, bt, manifest):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--offline", action="store_true")
-    build(ap.parse_args().offline)
+    try:
+        build(ap.parse_args().offline)
+    except SourceUnavailable as e:
+        # ECB outage: nothing was overwritten, so the last good data stays live.
+        # Skip this run instead of failing it; the next scheduled run catches up.
+        print(f"::warning title=ECB Data Portal unavailable::{e}. Skipped; last good data kept.")
+        sys.exit(0)

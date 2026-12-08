@@ -31,8 +31,10 @@ jobs:
       - name: Install dependencies
         run: pip install -r rates/pipeline/requirements.txt
 
-      # If the ECB feed is down or truncated, build.py stops here, nothing is
-      # committed, and the last good data stays on the website.
+      # Temporary ECB outages (503s, timeouts) are retried for ~4 minutes; if
+      # the portal is still down the run is skipped with a warning (not a
+      # failure). A truncated or malformed feed still fails the run. Either
+      # way nothing is committed and the last good data stays on the website.
       - name: Rebuild from the ECB Data Portal
         run: python rates/pipeline/build.py
 
