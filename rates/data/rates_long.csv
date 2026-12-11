@@ -4471,6 +4471,7 @@ date,field,value,unit,freq,source_key
 2026-12-07,estr_rate,2.445,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2026-12-08,estr_rate,2.446,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2026-12-09,estr_rate,2.444,% p.a.,daily,EST/B.EU000A2X2A25.WT
+2026-12-10,estr_rate,2.443,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2019-10-01,estr_transactions,432,count,daily,EST/B.EU000A2X2A25.NT
 2019-10-02,estr_transactions,397,count,daily,EST/B.EU000A2X2A25.NT
 2019-10-03,estr_transactions,373,count,daily,EST/B.EU000A2X2A25.NT
@@ -6314,6 +6315,7 @@ date,field,value,unit,freq,source_key
 2026-12-07,estr_transactions,834,count,daily,EST/B.EU000A2X2A25.NT
 2026-12-08,estr_transactions,838,count,daily,EST/B.EU000A2X2A25.NT
 2026-12-09,estr_transactions,919,count,daily,EST/B.EU000A2X2A25.NT
+2026-12-10,estr_transactions,872,count,daily,EST/B.EU000A2X2A25.NT
 2019-10-01,estr_volume,35996,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2019-10-02,estr_volume,33549,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2019-10-03,estr_volume,29200,EUR millions,daily,EST/B.EU000A2X2A25.TT
@@ -8157,6 +8159,7 @@ date,field,value,unit,freq,source_key
 2026-12-07,estr_volume,64601,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2026-12-08,estr_volume,65344,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2026-12-09,estr_volume,64231,EUR millions,daily,EST/B.EU000A2X2A25.TT
+2026-12-10,estr_volume,61190,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2019-10-01,euribor_12m,-0.3042174,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 2019-11-01,euribor_12m,-0.2719524,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 2019-12-01,euribor_12m,-0.2614,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
