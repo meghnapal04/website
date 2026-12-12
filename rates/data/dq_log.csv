@@ -26,6 +26,3 @@ date,field,check,severity,value,detail,review,review_note
 2026-04-16,estr_rate,stale_value,WARN,1.932,Identical value for 6 consecutive observations (limit 5),No data error,Matches the ECB's published value. €STR was flat between policy meetings.
 2026-07-10,estr_rate,stale_value,WARN,2.182,Identical value for 5 consecutive observations (limit 5),No data error,Matches the ECB's published value. €STR was flat between policy meetings.
 2026-08-07,estr_rate,stale_value,WARN,2.185,Identical value for 5 consecutive observations (limit 5),No data error,Matches the ECB's published value. €STR was flat between policy meetings.
-2026-12-10,yc_aaa_10y,missing_business_day,WARN,,No observation on an expected TARGET2 business day,Pending review,
-2026-12-10,yc_aaa_2y,missing_business_day,WARN,,No observation on an expected TARGET2 business day,Pending review,
-2026-12-10,yc_aaa_5y,missing_business_day,WARN,,No observation on an expected TARGET2 business day,Pending review,

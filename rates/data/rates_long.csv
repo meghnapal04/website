@@ -2628,6 +2628,7 @@ date,field,value,unit,freq,source_key
 2026-12-09,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
 2026-12-10,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
 2026-12-11,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
+2026-12-12,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
 2019-10-01,estr_rate,-0.549,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2019-10-02,estr_rate,-0.551,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2019-10-03,estr_rate,-0.555,% p.a.,daily,EST/B.EU000A2X2A25.WT
@@ -10341,6 +10342,7 @@ date,field,value,unit,freq,source_key
 2026-12-07,yc_aaa_10y,3.255855934,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2026-12-08,yc_aaa_10y,3.229205952,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2026-12-09,yc_aaa_10y,3.23020209,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
+2026-12-10,yc_aaa_10y,3.200667502,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2019-10-01,yc_aaa_2y,-0.7908502089,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2019-10-02,yc_aaa_2y,-0.7977470724,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2019-10-03,yc_aaa_2y,-0.808946633,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
@@ -12178,6 +12180,7 @@ date,field,value,unit,freq,source_key
 2026-12-07,yc_aaa_2y,3.003743867,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2026-12-08,yc_aaa_2y,2.986576681,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2026-12-09,yc_aaa_2y,2.976373989,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
+2026-12-10,yc_aaa_2y,2.974552897,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2019-10-01,yc_aaa_5y,-0.747786125,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2019-10-02,yc_aaa_5y,-0.7487159316,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2019-10-03,yc_aaa_5y,-0.7823411466,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
@@ -14015,3 +14018,4 @@ date,field,value,unit,freq,source_key
 2026-12-07,yc_aaa_5y,3.017943459,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2026-12-08,yc_aaa_5y,2.986773328,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2026-12-09,yc_aaa_5y,2.982693574,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
+2026-12-10,yc_aaa_5y,2.966464156,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
