@@ -1845,3 +1845,4 @@ date,estr_rate,estr_volume,estr_transactions,dfr,yc_aaa_2y,yc_aaa_5y,yc_aaa_10y,
 2026-12-10,2.443,61190,872,2.5,2.97455,2.96646,3.20067,-5.7,22.6115,OK,
 2026-12-11,2.442,60243,875,2.5,2.92269,2.9093,3.16606,-5.8,24.3376,OK,
 2026-12-14,2.443,59392,875,2.5,2.93849,2.9134,3.15622,-5.7,21.7732,OK,
+2026-12-15,2.443,64014,869,2.5,,,,-5.7,,WARN,yc_aaa_10y:missing_business_day; yc_aaa_2y:missing_business_day; yc_aaa_5y:missing_business_day
