@@ -10358,6 +10358,7 @@ date,field,value,unit,freq,source_key
 2026-12-10,yc_aaa_10y,3.200667502,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2026-12-11,yc_aaa_10y,3.166062726,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2026-12-14,yc_aaa_10y,3.156219731,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
+2026-12-15,yc_aaa_10y,3.158852837,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y
 2019-10-01,yc_aaa_2y,-0.7908502089,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2019-10-02,yc_aaa_2y,-0.7977470724,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2019-10-03,yc_aaa_2y,-0.808946633,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
@@ -12198,6 +12199,7 @@ date,field,value,unit,freq,source_key
 2026-12-10,yc_aaa_2y,2.974552897,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2026-12-11,yc_aaa_2y,2.922686595,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2026-12-14,yc_aaa_2y,2.938488039,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
+2026-12-15,yc_aaa_2y,2.921397405,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2019-10-01,yc_aaa_5y,-0.747786125,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2019-10-02,yc_aaa_5y,-0.7487159316,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2019-10-03,yc_aaa_5y,-0.7823411466,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
@@ -14038,3 +14040,4 @@ date,field,value,unit,freq,source_key
 2026-12-10,yc_aaa_5y,2.966464156,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2026-12-11,yc_aaa_5y,2.909299141,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2026-12-14,yc_aaa_5y,2.913401816,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
+2026-12-15,yc_aaa_5y,2.906384938,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
