@@ -2638,6 +2638,7 @@ date,field,value,unit,freq,source_key
 2026-12-19,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
 2026-12-20,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
 2026-12-21,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
+2026-12-22,dfr,2.5,% p.a.,daily,FM/D.U2.EUR.4F.KR.DFR.LEV
 2019-10-01,estr_rate,-0.549,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2019-10-02,estr_rate,-0.551,% p.a.,daily,EST/B.EU000A2X2A25.WT
 2019-10-03,estr_rate,-0.555,% p.a.,daily,EST/B.EU000A2X2A25.WT
@@ -8190,6 +8191,7 @@ date,field,value,unit,freq,source_key
 2026-12-16,estr_volume,59615,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2026-12-17,estr_volume,62127,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2026-12-18,estr_volume,59246,EUR millions,daily,EST/B.EU000A2X2A25.TT
+2026-12-21,estr_volume,62227,EUR millions,daily,EST/B.EU000A2X2A25.TT
 2019-10-01,euribor_12m,-0.3042174,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 2019-11-01,euribor_12m,-0.2719524,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
 2019-12-01,euribor_12m,-0.2614,% p.a.,monthly,FM/M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA
@@ -12223,6 +12225,7 @@ date,field,value,unit,freq,source_key
 2026-12-16,yc_aaa_2y,2.867134096,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2026-12-17,yc_aaa_2y,2.969438502,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2026-12-18,yc_aaa_2y,2.969374134,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
+2026-12-21,yc_aaa_2y,2.980911264,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y
 2019-10-01,yc_aaa_5y,-0.747786125,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2019-10-02,yc_aaa_5y,-0.7487159316,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2019-10-03,yc_aaa_5y,-0.7823411466,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
@@ -14067,3 +14070,4 @@ date,field,value,unit,freq,source_key
 2026-12-16,yc_aaa_5y,2.8671269,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2026-12-17,yc_aaa_5y,2.957871167,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
 2026-12-18,yc_aaa_5y,2.971437191,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
+2026-12-21,yc_aaa_5y,2.996513749,% p.a.,daily,YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_5Y
